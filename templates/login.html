@@ -1,0 +1,102 @@
+<!--
+Login template for Bookstore/Library app.
+Purpose: simple admin login form with flashed message display.
+Minimal inline CSS for centered card over a dimmed background image.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login - Bookstore Management System</title>
+  <style>
+    /* Full-page centered layout with background image + dark overlay */
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      height: 100vh;
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background:
+        linear-gradient(to bottom, rgba(0,0,0,.5), rgba(0,0,0,.5)),
+        url('{{ url_for("static", filename="images/login.webp") }}') no-repeat center center;
+      background-size: cover;
+      color: #fff;
+    }
+    /* Card container for the login form */
+    .login-container {
+      width: 100%;
+      max-width: 400px;
+      background: rgba(255,255,255,.5);
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,.2);
+      text-align: center;
+      color: #333;
+    }
+    /* Title styling */
+    h1 {
+      margin: 0 0 16px;
+      font-size: 24px;
+      color: #333;
+    }
+    /* Vertical spacing for form elements */
+    form { display: grid; gap: 12px; text-align: left; }
+    /* Labels wrap inputs for better click targets */
+    label { display: grid; gap: 6px; font-weight: 600; }
+    /* Basic input styling */
+    input[type="text"], input[type="password"] {
+      padding: 10px;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+    /* Submit button with hover feedback */
+    button {
+      padding: 12px;
+      background: #333;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      transition: background-color .3s, transform .3s;
+    }
+    button:hover { background: #555; transform: scale(1.02); }
+    /* Flash message box (for login errors, etc.) */
+    .flash {
+      background: #fee;
+      border: 1px solid #f99;
+      color: #900;
+      padding: 8px;
+      margin-bottom: 10px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h1>Admin Login</h1>
+
+    <!-- Show any flashed messages from Flask (e.g., invalid credentials) -->
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        {% for msg in messages %}
+          <div class="flash">{{ msg }}</div>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+
+    <!-- POSTs credentials to auth.login route -->
+    <form method="post" action="{{ url_for('auth.login') }}">
+      <label>
+        Username
+        <input type="text" name="username" required />
+      </label>
+      <label>
+        Password
+        <input type="password" name="password" required />
+      </label>
+      <button type="submit">Log In</button>
+    </form>
+  </div>
+</body>
+</html>

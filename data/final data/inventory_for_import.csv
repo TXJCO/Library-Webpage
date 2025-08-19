@@ -1,0 +1,701 @@
+title,author,genre,quantity,price
+Blazing Ashes,Ava Brooks,Cooking,799,14.83
+Blazing Boundaries,Zoe Rivera,Romance,1763,15.03
+Blazing Casefiles,Cooper Brooks,Children,677,7.44
+Blazing Echoes,Liam Johnson,Romance,1396,13.48
+Blazing Flames,Ryan Foster,Fantasy,720,15.93
+Blazing Harbor,Ivy Chen,Sci-Fi,376,18.69
+Blazing Haven,Ariana Stone,Outdoor Survival,1429,21.08
+Blazing Hearts,Aria West,Historical,744,15.85
+Blazing Hunt,Kai Wells,Outdoor Survival,2196,19.33
+Blazing Labyrinth,Lily Foster,Mystery,385,11.81
+Blazing Letters,Jack Ramos,Romance,1216,10.88
+Blazing Pact,Isla Lawson,Cooking,649,27.83
+Blazing Promises,Lucas Zhang,Romance,1045,13.62
+Blazing Ridge,Aria Lopez,Cooking,349,19.5
+Blazing Ritual,Ivy Rivera,Outdoor Survival,1426,23.17
+Blazing Shards,Iris Carter,True Crime,1620,12.05
+Blazing Shelter,Jack Ramos,Mystery,1188,13.94
+Blazing Skies,Ivy Page,Nonfiction,797,17.78
+Blazing Storm,Sage Chen,Romance,1702,11.65
+Blazing Survivor,Olivia Foster,Nonfiction,1075,18.35
+Blazing Thaw,Levi Bennett,Horror,803,14.71
+Blazing Thorns,Sage Shaw,Mystery,936,11.28
+Blazing Tides,Zoe Foster,Self-Help,870,13.88
+Blazing Tracks,Sofia Carter,Outdoor Survival,2394,22.18
+Blazing Trails,Mia Knight,Outdoor Survival,962,23.63
+Blazing Vows,Lucas Zhang,Sci-Fi,541,15.92
+Blazing Witness,Jack Page,Cooking,908,26.98
+Blazing Woods,Leo Stone,Historical,334,15.79
+Broken Ashes,Ezra Singh,True Crime,1220,17.42
+Broken Boundaries,Isla Garcia,Children,1014,9.75
+Broken Casefiles,Cooper Miller,Fantasy,1048,15.52
+Broken Crossing,Aria Lopez,True Crime,1261,14.67
+Broken Hearts,Nova Brown,Sci-Fi,469,11.17
+Broken Hunt,Nora Knight,Historical,970,13.13
+Broken Labyrinth,Jade West,Mystery,857,15.2
+Broken Letters,Henry Ramos,Children,295,7.1
+Broken Pact,Zoe Lopez,True Crime,1153,18.16
+Broken Ridge,Theo Ramos,True Crime,972,12.81
+Broken Ritual,Iris Ali,Romance,1136,12.3
+Broken Shards,Chloe Stone,Cooking,611,29.69
+Broken Skies,Iris Zhang,Outdoor Survival,1450,24.56
+Broken Storm,Henry Brown,Horror,734,11.77
+Broken Summit,Olivia Adams,Sci-Fi,385,11.26
+Broken Survivor,Leo Smith,Nonfiction,1398,18.67
+Broken Thaw,Nora Hudson,Romance,2002,11.47
+Broken Thorns,Sofia Stone,Horror,536,16.25
+Broken Tides,Sage Lopez,Romance,1565,14.84
+Broken Tracks,Aiden Reed,Fantasy,442,15.75
+Broken Vows,Isla Bennett,Romance,2009,13.79
+Broken Witness,Maya Vega,True Crime,1628,18.85
+Broken Woods,Theo Brooks,Romance,1663,10.45
+Crimson Boundaries,Nova Brown,Nonfiction,1280,21.41
+Crimson Casefiles,Mason Ali,Sci-Fi,583,17.06
+Crimson Crossing,Sage Newman,Romance,1000,15.01
+Crimson Flames,Jade Hudson,Self-Help,769,13.13
+Crimson Haven,Evan Quinn,Self-Help,521,13.74
+Crimson Hearts,Ariana Stone,Outdoor Survival,979,15.46
+Crimson Hunt,Iris Smith,Sci-Fi,892,13.75
+Crimson Labyrinth,Lucas Nguyen,Outdoor Survival,947,21.31
+Crimson Pact,Jade Carter,Outdoor Survival,1076,15.48
+Crimson Promises,Maya Bennett,Sci-Fi,446,11.45
+Crimson Ridge,Iris Chen,Romance,1295,13.69
+Crimson Ritual,Ruby Hudson,Historical,884,19.0
+Crimson Shards,Jade Carter,Historical,1321,18.97
+Crimson Storm,Mia Jenkins,Horror,960,14.83
+Crimson Survivor,Ivy Jenkins,Nonfiction,968,20.72
+Crimson Thorns,Jack Knight,Mystery,298,17.35
+Crimson Tides,Sage Diaz,Romance,1428,9.72
+Crimson Tracks,Zoe Williams,Outdoor Survival,1859,19.85
+Crimson Vows,Isla Brooks,Romance,1439,12.87
+Crimson Woods,Henry Hudson,Historical,1080,12.61
+Crystal Boundaries,Ivy Page,Romance,1250,13.69
+Crystal Casefiles,Leo Smith,Children,910,7.4
+Crystal Crossing,Zoe Rivera,Horror,562,15.53
+Crystal Flames,Owen Nguyen,Children,697,7.39
+Crystal Harbor,Olivia Patel,Romance,1086,11.13
+Crystal Haven,Cooper Brooks,Self-Help,301,15.8
+Crystal Hearts,Ariana Stone,Children,762,10.85
+Crystal Hunt,Isla Brooks,Horror,1132,14.23
+Crystal Labyrinth,Mia Knight,Cooking,796,20.74
+Crystal Letters,Lucas Nguyen,Horror,764,15.0
+Crystal Pact,Sage Nguyen,Horror,1194,16.02
+Crystal Promises,Ariana Nguyen,Horror,380,15.82
+Crystal Ritual,Aria Hayes,Children,970,8.93
+Crystal Shards,Ivy Reed,Historical,316,18.26
+Crystal Shelter,Isla Garcia,Historical,846,17.31
+Crystal Storm,Jack Page,Romance,959,11.01
+Crystal Summit,Theo Davis,Fantasy,394,14.84
+Crystal Survivor,Sage Shaw,Fantasy,917,15.71
+Crystal Thaw,Cooper Miller,Romance,1772,15.27
+Crystal Thorns,Leo Smith,Romance,1315,11.5
+Crystal Tides,Zoe Rivera,Sci-Fi,383,17.73
+Crystal Tracks,Ada Park,True Crime,1091,12.76
+Crystal Vows,Iris Ali,Self-Help,425,18.42
+Crystal Witness,Theo Kim,Romance,1664,10.38
+Emerald Ashes,Olivia Reed,Horror,803,10.5
+Emerald Boundaries,Sage Shaw,Romance,1192,9.85
+Emerald Casefiles,Nora Knight,Children,776,8.66
+Emerald Echoes,Iris Smith,Self-Help,755,17.23
+Emerald Haven,Nova Knight,Romance,1022,12.29
+Emerald Hearts,Jade West,Historical,1004,16.46
+Emerald Hunt,Mila Stone,Mystery,479,11.34
+Emerald Letters,Ryan Vega,Children,1000,7.89
+Emerald Pact,Ivy Chen,Sci-Fi,229,16.06
+Emerald Promises,Emma Lawson,Sci-Fi,535,12.78
+Emerald Ridge,Maya Patel,Romance,1525,10.72
+Emerald Shards,Aria Hayes,Outdoor Survival,2036,20.47
+Emerald Shelter,Ivy Reed,Historical,580,18.12
+Emerald Skies,Ava Bennett,Outdoor Survival,1268,15.35
+Emerald Storm,Leo Park,Cooking,330,17.5
+Emerald Thaw,Owen Rivera,Historical,872,14.06
+Emerald Thorns,Ruby Hudson,Children,1148,11.23
+Emerald Tides,Emma Hayes,Outdoor Survival,1175,15.58
+Emerald Tracks,Sage Zhang,Sci-Fi,323,17.71
+Emerald Trails,Nova Knight,Cooking,403,21.41
+Emerald Vows,Isla Brooks,Outdoor Survival,1921,24.95
+Endless Ashes,Aiden Jenkins,Historical,781,14.22
+Endless Boundaries,Henry Miller,Fantasy,469,13.52
+Endless Crossing,Theo Ramos,Self-Help,780,13.06
+Endless Echoes,Jack Lopez,Sci-Fi,1079,15.52
+Endless Flames,Emma Rivera,Romance,1286,14.95
+Endless Haven,Emma Hayes,Outdoor Survival,1154,21.25
+Endless Hearts,Ezra Singh,Outdoor Survival,1884,20.0
+Endless Hunt,Mason Brown,True Crime,1516,12.72
+Endless Labyrinth,Ruby Page,True Crime,823,13.57
+Endless Letters,Iris Chen,Outdoor Survival,1453,24.94
+Endless Promises,Liam Khan,Fantasy,462,18.87
+Endless Ridge,Evan West,True Crime,1139,16.91
+Endless Ritual,Sage Chen,True Crime,640,17.32
+Endless Shards,Evan Quinn,Horror,402,15.25
+Endless Shelter,Sage Quinn,Romance,1403,15.58
+Endless Skies,Jade Newman,Sci-Fi,840,12.03
+Endless Storm,Chloe Lopez,Romance,2405,12.13
+Endless Summit,Theo Ramos,Sci-Fi,911,18.63
+Endless Survivor,Owen Nguyen,Fantasy,472,15.97
+Endless Thorns,Henry Ramos,Self-Help,751,15.39
+Endless Tracks,Ada Foster,Horror,664,15.36
+Endless Trails,Emma Page,Outdoor Survival,1674,22.29
+Endless Vows,Sage Brown,Outdoor Survival,1208,24.46
+Endless Witness,Jade West,Outdoor Survival,1709,17.5
+Eternal Ashes,Ryan Chen,Horror,904,15.43
+Eternal Casefiles,Theo Kim,Outdoor Survival,1674,24.36
+Eternal Crossing,Henry Brown,Self-Help,422,16.61
+Eternal Harbor,Chloe Stone,Children,335,12.15
+Eternal Haven,Owen Brown,Self-Help,802,12.56
+Eternal Hunt,Liam West,Children,426,11.57
+Eternal Labyrinth,Sage Zhang,Mystery,752,17.02
+Eternal Letters,Liam Johnson,True Crime,1511,19.91
+Eternal Pact,Jack Page,Horror,659,16.01
+Eternal Promises,Zoe Williams,True Crime,1350,16.48
+Eternal Ritual,Owen Shaw,Outdoor Survival,1649,23.01
+Eternal Shards,Isla Garcia,Fantasy,462,14.2
+Eternal Shelter,Ruby Brooks,Romance,1943,11.5
+Eternal Skies,Maya Vega,Outdoor Survival,1000,17.95
+Eternal Storm,Mila Page,Children,743,8.83
+Eternal Summit,Cooper Brooks,Outdoor Survival,1950,21.07
+Eternal Survivor,Ariana Newman,Romance,1330,12.08
+Eternal Thorns,Ava Brooks,Horror,899,15.0
+Eternal Tides,Nora Kim,True Crime,1535,18.18
+Eternal Tracks,Iris Ali,Romance,1517,13.36
+Eternal Trails,Aria Lopez,Horror,520,15.16
+Eternal Vows,Jack Lopez,Romance,1967,14.06
+Eternal Witness,Isla Garcia,Outdoor Survival,1259,24.73
+Eternal Woods,Sage Brown,Historical,516,15.23
+Fading Ashes,Lily Park,Sci-Fi,380,13.56
+Fading Boundaries,Theo Ali,True Crime,1818,17.49
+Fading Casefiles,Jade Newman,Horror,742,12.38
+Fading Flames,Olivia Patel,Outdoor Survival,1340,23.79
+Fading Harbor,Ariana Wells,Nonfiction,526,17.06
+Fading Haven,Ariana Newman,True Crime,1843,13.28
+Fading Hearts,Isla Lawson,Fantasy,455,14.66
+Fading Hunt,Ada Nguyen,Cooking,540,23.97
+Fading Labyrinth,Mason Young,Sci-Fi,701,14.32
+Fading Letters,Sage Shaw,Nonfiction,787,16.48
+Fading Pact,Mason Ali,Outdoor Survival,1493,23.42
+Fading Promises,Sage Brown,Self-Help,844,16.85
+Fading Ridge,Aiden Bennett,Sci-Fi,869,18.89
+Fading Ritual,Theo Kim,Outdoor Survival,1447,17.09
+Fading Shards,Leo Stone,Children,948,11.0
+Fading Shelter,Iris Khan,Horror,960,16.44
+Fading Storm,Ezra Vega,Horror,667,10.92
+Fading Thaw,Ada Hudson,True Crime,1495,18.66
+Fading Thorns,Mia Jenkins,Historical,882,16.82
+Fading Tides,Sage Chen,Historical,605,12.23
+Fading Tracks,Nova Brown,Self-Help,248,16.51
+Fading Trails,Mila Smith,Mystery,978,15.48
+Fading Vows,Zoe Williams,Cooking,352,24.2
+Fading Witness,Lily Wells,Self-Help,980,16.93
+Fading Woods,Olivia Johnson,True Crime,1849,19.1
+Feral Ashes,Ezra Williams,True Crime,820,12.69
+Feral Boundaries,Ryan Bennett,Horror,599,15.19
+Feral Casefiles,Chloe Lopez,Outdoor Survival,1768,22.07
+Feral Crossing,Ryan Patel,Mystery,998,16.0
+Feral Echoes,Isla Vega,Self-Help,497,12.87
+Feral Flames,Ava Lawson,True Crime,1463,16.51
+Feral Haven,Sage Zhang,Romance,978,15.9
+Feral Hearts,Kai Rivera,Cooking,1294,16.44
+Feral Hunt,Iris Khan,Cooking,1286,15.6
+Feral Labyrinth,Henry Hudson,Outdoor Survival,1126,19.69
+Feral Promises,Isla Garcia,Horror,772,12.77
+Feral Ridge,Kai Reed,Sci-Fi,580,13.2
+Feral Ritual,Sage Lopez,Romance,2074,13.03
+Feral Shards,Ruby Chen,Cooking,475,25.01
+Feral Shelter,Ethan Zhang,Outdoor Survival,1330,22.01
+Feral Skies,Zoe Foster,Self-Help,590,15.34
+Feral Storm,Isla Foster,Romance,1060,10.25
+Feral Survivor,Aria Hayes,Historical,1022,12.38
+Feral Thaw,Iris Chen,Nonfiction,404,20.42
+Feral Thorns,Evan Chen,Horror,684,15.68
+Feral Tides,Olivia Foster,True Crime,1798,13.37
+Feral Tracks,Theo Ramos,Cooking,518,19.66
+Feral Trails,Theo Brooks,Horror,847,10.51
+Feral Vows,Ariana Nguyen,Horror,538,10.32
+Feral Witness,Mia Jenkins,Romance,1488,14.23
+Feral Woods,Ada Foster,Children,721,7.49
+First Ashes,Maya Jenkins,Romance,836,12.85
+First Boundaries,Emma Stone,True Crime,1634,15.77
+First Casefiles,Isla Bennett,True Crime,2234,15.94
+First Crossing,Jade Diaz,Mystery,302,10.18
+First Echoes,Zoe Foster,Fantasy,757,11.11
+First Flames,Ariana Wells,Sci-Fi,547,12.11
+First Harbor,Levi Carter,Romance,1620,13.0
+First Haven,Zoe Williams,Romance,1890,10.6
+First Hearts,Kai Ramos,Children,493,10.61
+First Labyrinth,Isla Ali,Sci-Fi,1070,12.44
+First Letters,Nova Williams,Mystery,995,14.49
+First Pact,Mia Diaz,Children,388,11.3
+First Ridge,Ariana Nguyen,Fantasy,1063,13.61
+First Ritual,Evan Chen,True Crime,760,13.88
+First Skies,Ryan Vega,Outdoor Survival,1850,21.47
+First Storm,Isla Brown,True Crime,881,15.08
+First Summit,Sage Shaw,True Crime,1520,16.09
+First Survivor,Noah Zhang,True Crime,1201,14.59
+First Thaw,Jade Singh,Outdoor Survival,1558,15.32
+First Thorns,Henry Brown,Outdoor Survival,1213,22.57
+First Tides,Lily Patel,Children,234,11.8
+First Tracks,Jade Singh,Historical,977,18.5
+First Trails,Emma Kim,Fantasy,390,11.56
+First Vows,Emma Williams,Romance,1476,10.51
+First Witness,Owen Rivera,Romance,1882,11.76
+First Woods,Levi Young,Horror,371,16.11
+Forgotten Boundaries,Jack Page,Fantasy,1050,16.05
+Forgotten Casefiles,Olivia Johnson,Romance,840,10.23
+Forgotten Crossing,Isla Brooks,Nonfiction,559,23.27
+Forgotten Echoes,Maya Ramos,Romance,1316,12.12
+Forgotten Harbor,Sage Diaz,Outdoor Survival,1495,16.23
+Forgotten Haven,Ava Bennett,Outdoor Survival,1082,24.97
+Forgotten Hearts,Zoe Williams,Self-Help,437,18.39
+Forgotten Hunt,Henry Ramos,True Crime,1741,16.92
+Forgotten Labyrinth,Zoe Williams,Children,743,11.49
+Forgotten Pact,Ava Wells,Horror,426,14.26
+Forgotten Promises,Ivy Rivera,Mystery,382,15.04
+Forgotten Ridge,Zoe Lopez,True Crime,1222,19.0
+Forgotten Ritual,Cooper Miller,Cooking,406,28.5
+Forgotten Shards,Zoe Hayes,Sci-Fi,1142,11.26
+Forgotten Shelter,Nova Brown,Horror,990,12.91
+Forgotten Skies,Zoe Williams,Cooking,372,26.15
+Forgotten Summit,Aria Garcia,Cooking,512,18.52
+Forgotten Survivor,Maya Bennett,Mystery,985,12.07
+Forgotten Thorns,Sage Reed,Mystery,750,17.4
+Forgotten Tides,Henry Ramos,Self-Help,334,13.23
+Forgotten Trails,Sage Zhang,True Crime,1307,18.73
+Forgotten Vows,Aria Park,Nonfiction,869,21.35
+Forgotten Witness,Sofia Stone,Children,1156,9.62
+Forgotten Woods,Maya Vega,Children,998,10.51
+Frozen Ashes,Elle Bennett,True Crime,1379,16.99
+Frozen Casefiles,Jade Vega,Self-Help,1040,13.35
+Frozen Crossing,Henry Ramos,Cooking,325,13.49
+Frozen Flames,Ivy Rivera,Outdoor Survival,1129,23.22
+Frozen Harbor,Ivy Page,Outdoor Survival,1100,15.46
+Frozen Haven,Nora Kim,Historical,1361,16.74
+Frozen Hunt,Isla Foster,Outdoor Survival,1495,16.5
+Frozen Labyrinth,Cooper Brooks,Self-Help,751,17.99
+Frozen Letters,Jade Vega,Children,1001,9.79
+Frozen Pact,Aria Nguyen,Mystery,488,11.68
+Frozen Promises,Kai Vega,Outdoor Survival,2064,19.87
+Frozen Ridge,Ryan Vega,Fantasy,766,18.56
+Frozen Ritual,Jack Knight,Historical,998,11.86
+Frozen Shelter,Aria Wells,Romance,2038,14.49
+Frozen Storm,Iris Jenkins,Romance,1752,9.5
+Frozen Survivor,Jade Hudson,True Crime,1270,16.62
+Frozen Thaw,Ryan Chen,Nonfiction,1018,15.23
+Frozen Thorns,Isla Zhang,Romance,1787,10.37
+Frozen Tides,Mason Young,Nonfiction,964,21.6
+Frozen Tracks,Aiden Reed,Romance,1760,14.29
+Frozen Trails,Liam West,Mystery,794,11.83
+Frozen Vows,Ryan Chen,Historical,1069,18.89
+Frozen Witness,Owen Nguyen,True Crime,686,15.33
+Golden Ashes,Noah Wells,Romance,1124,9.51
+Golden Boundaries,Maya Quinn,Romance,1788,11.25
+Golden Casefiles,Zoe Hayes,True Crime,1786,19.3
+Golden Echoes,Evan Chen,True Crime,742,16.7
+Golden Flames,Sofia Carter,Outdoor Survival,1756,21.37
+Golden Harbor,Aiden Jenkins,Mystery,1196,16.16
+Golden Haven,Olivia Adams,Sci-Fi,672,12.05
+Golden Hearts,Cooper Davis,Children,424,11.76
+Golden Hunt,Liam West,Self-Help,973,14.81
+Golden Labyrinth,Henry Stone,Nonfiction,806,17.74
+Golden Promises,Mason Young,True Crime,1207,19.9
+Golden Ridge,Aiden Bennett,Outdoor Survival,1952,21.2
+Golden Shards,Leo Park,Cooking,643,23.97
+Golden Shelter,Iris Johnson,Historical,448,11.78
+Golden Storm,Aria Hayes,Sci-Fi,696,16.53
+Golden Summit,Olivia Adams,Sci-Fi,1135,15.09
+Golden Survivor,Levi Kim,Outdoor Survival,1060,15.38
+Golden Tides,Sage Newman,True Crime,1550,14.05
+Golden Trails,Cooper Brooks,True Crime,2046,17.55
+Golden Vows,Ruby Hudson,Fantasy,238,18.87
+Golden Witness,Emma Page,Nonfiction,636,17.2
+Golden Woods,Nora Knight,True Crime,895,14.64
+Hidden Ashes,Chloe Hudson,Self-Help,605,14.96
+Hidden Boundaries,Aria Wells,Children,454,7.86
+Hidden Casefiles,Ethan Zhang,Children,1174,10.52
+Hidden Echoes,Nora Hudson,True Crime,1676,17.56
+Hidden Flames,Aiden Reed,Mystery,896,15.31
+Hidden Hearts,Mia Zhang,Sci-Fi,1057,17.22
+Hidden Hunt,Sage Page,True Crime,1136,18.29
+Hidden Labyrinth,Jack Ramos,Sci-Fi,1232,12.43
+Hidden Letters,Emma West,True Crime,844,18.47
+Hidden Pact,Kai Wells,Romance,1604,15.64
+Hidden Promises,Aria Garcia,Horror,662,10.45
+Hidden Ridge,Ivy Chen,Horror,558,11.23
+Hidden Ritual,Jade Diaz,Romance,1376,13.01
+Hidden Shards,Mia Lopez,Romance,1763,15.13
+Hidden Storm,Liam Johnson,Nonfiction,397,13.56
+Hidden Survivor,Maya Williams,True Crime,1507,17.77
+Hidden Thorns,Ada Hudson,Self-Help,756,15.61
+Hidden Tides,Chloe Hudson,Romance,2077,10.77
+Hidden Trails,Sofia Carter,Horror,1111,9.56
+Hidden Vows,Eli Quinn,True Crime,1333,19.33
+Hidden Witness,Cooper Rivera,True Crime,764,13.34
+Hidden Woods,Lucas Nguyen,Historical,842,12.05
+Icy Ashes,Theo Shaw,Sci-Fi,569,13.3
+Icy Boundaries,Nora Williams,Romance,1307,12.83
+Icy Crossing,Aria Garcia,Nonfiction,427,15.92
+Icy Echoes,Evan Chen,Outdoor Survival,1129,19.17
+Icy Flames,Nora Smith,Fantasy,234,15.98
+Icy Haven,Sage Page,Children,850,11.21
+Icy Hearts,Owen Rivera,True Crime,1842,17.66
+Icy Letters,Ruby Shaw,Self-Help,695,10.89
+Icy Pact,Liam West,Outdoor Survival,1372,15.6
+Icy Ridge,Levi Carter,Nonfiction,571,23.02
+Icy Shards,Jade Diaz,Romance,1247,14.13
+Icy Shelter,Chloe Lopez,Outdoor Survival,907,20.71
+Icy Skies,Ezra Young,True Crime,1963,12.6
+Icy Storm,Ezra Williams,Nonfiction,403,15.96
+Icy Summit,Aiden Lopez,Children,326,12.44
+Icy Survivor,Jade Diaz,Romance,1316,14.91
+Icy Thaw,Henry Brown,Romance,1121,12.88
+Icy Thorns,Sage Chen,Mystery,913,11.15
+Icy Tides,Owen Brown,Horror,1081,16.02
+Icy Trails,Emma Stone,Romance,1400,13.0
+Icy Vows,Ariana Newman,Historical,762,19.25
+Icy Witness,Aria Lopez,Nonfiction,347,23.19
+Icy Woods,Sage Diaz,Sci-Fi,1109,14.93
+Last Ashes,Nova Williams,Romance,1792,10.23
+Last Casefiles,Ryan Vega,Romance,1123,12.2
+Last Crossing,Nova Brown,Romance,1774,9.54
+Last Flames,Jack Page,Nonfiction,539,14.27
+Last Harbor,Isla Page,Horror,718,10.54
+Last Haven,Olivia Foster,Cooking,809,22.11
+Last Hearts,Aria Garcia,Outdoor Survival,1459,15.93
+Last Hunt,Sage Carter,Outdoor Survival,1488,20.23
+Last Labyrinth,Cooper Rivera,Mystery,1148,11.14
+Last Letters,Mason Brown,True Crime,851,15.64
+Last Pact,Cooper Rivera,Sci-Fi,665,18.03
+Last Promises,Leo Chen,Romance,1187,13.5
+Last Ridge,Zoe Foster,Outdoor Survival,1662,15.03
+Last Ritual,Isla Ali,Romance,1160,12.49
+Last Shards,Mason Ali,Outdoor Survival,1393,15.04
+Last Shelter,Sage Diaz,Romance,1438,10.57
+Last Skies,Ivy Jenkins,Sci-Fi,708,14.0
+Last Storm,Maya Adams,Historical,492,16.45
+Last Summit,Elle Bennett,Historical,652,16.54
+Last Survivor,Aria Lopez,Sci-Fi,754,16.28
+Last Thorns,Ezra Williams,Romance,1225,11.72
+Last Tides,Owen Rivera,Outdoor Survival,1170,21.74
+Last Trails,Isla Vega,Mystery,354,15.1
+Last Vows,Evan Chen,Outdoor Survival,1232,24.73
+Last Woods,Zoe Foster,True Crime,1291,17.5
+Lonely Boundaries,Ivy Chen,Historical,1122,17.21
+Lonely Crossing,Sage Newman,Romance,2094,13.46
+Lonely Echoes,Mia Jenkins,Self-Help,479,11.93
+Lonely Flames,Leo Park,Outdoor Survival,1070,16.83
+Lonely Harbor,Ariana Newman,Mystery,970,15.73
+Lonely Haven,Sage Page,True Crime,1342,15.96
+Lonely Hearts,Iris Williams,Outdoor Survival,709,20.71
+Lonely Hunt,Sage Brown,Fantasy,571,13.37
+Lonely Labyrinth,Jade West,True Crime,936,17.2
+Lonely Letters,Henry Stone,Self-Help,1337,11.46
+Lonely Pact,Cooper Rivera,Outdoor Survival,1289,16.53
+Lonely Promises,Aria Garcia,Fantasy,791,13.65
+Lonely Ridge,Nova Williams,Romance,1849,13.62
+Lonely Ritual,Jade Carter,Romance,997,10.6
+Lonely Shards,Leo Stone,Historical,574,13.79
+Lonely Shelter,Chloe Hudson,Children,352,10.81
+Lonely Skies,Iris Garcia,Horror,1474,16.11
+Lonely Storm,Mila Stone,Fantasy,850,12.41
+Lonely Survivor,Lily Wells,Romance,1180,14.53
+Lonely Thaw,Nova Williams,True Crime,797,13.22
+Lonely Thorns,Evan West,Sci-Fi,1235,14.57
+Lonely Tracks,Iris Williams,Historical,246,16.17
+Lonely Trails,Maya Lawson,Romance,1405,10.71
+Lonely Vows,Isla Brooks,Romance,2270,15.71
+Lonely Witness,Olivia Adams,Romance,1574,12.07
+Midnight Ashes,Mia Knight,Outdoor Survival,1649,20.92
+Midnight Boundaries,Zoe Hayes,Sci-Fi,900,16.79
+Midnight Casefiles,Ada Nguyen,Mystery,1043,10.42
+Midnight Crossing,Mila Stone,Horror,1246,9.94
+Midnight Haven,Aria Lopez,True Crime,1920,19.25
+Midnight Labyrinth,Noah Wells,Sci-Fi,829,18.59
+Midnight Letters,Lily Foster,Romance,2350,11.6
+Midnight Ridge,Zoe Rivera,Self-Help,356,10.93
+Midnight Ritual,Jade Newman,Outdoor Survival,1046,16.56
+Midnight Shards,Theo Kim,True Crime,1758,13.17
+Midnight Shelter,Theo Ali,Self-Help,1468,13.11
+Midnight Skies,Mia Knight,Cooking,293,21.67
+Midnight Survivor,Ryan Foster,Outdoor Survival,2104,22.08
+Midnight Thaw,Isla Brooks,Nonfiction,788,22.32
+Midnight Trails,Ryan Bennett,Romance,1529,14.3
+Midnight Witness,Mason Brown,Sci-Fi,601,16.25
+Moonlit Ashes,Noah Wells,Historical,402,13.21
+Moonlit Casefiles,Theo Shaw,Historical,707,15.18
+Moonlit Crossing,Mila Stone,Outdoor Survival,1168,19.54
+Moonlit Echoes,Iris Khan,Outdoor Survival,2100,21.06
+Moonlit Flames,Iris Johnson,Outdoor Survival,1948,19.31
+Moonlit Hearts,Henry Ramos,Historical,733,18.21
+Moonlit Labyrinth,Jade Hudson,Outdoor Survival,1614,20.9
+Moonlit Letters,Sage Lopez,True Crime,1135,16.7
+Moonlit Pact,Isla Ali,Horror,412,10.12
+Moonlit Promises,Sage Shaw,Sci-Fi,714,16.38
+Moonlit Ridge,Jade West,Historical,774,12.2
+Moonlit Ritual,Ruby Page,Cooking,695,17.4
+Moonlit Shelter,Jade West,Outdoor Survival,1351,17.01
+Moonlit Skies,Ezra Vega,Children,888,11.8
+Moonlit Summit,Aria Park,Romance,1508,13.84
+Moonlit Survivor,Sage Lopez,True Crime,1879,19.31
+Moonlit Thaw,Aria Lopez,Outdoor Survival,1204,21.35
+Moonlit Thorns,Iris Smith,Children,298,11.33
+Moonlit Tides,Aria Reed,Historical,887,16.57
+Moonlit Tracks,Olivia Foster,Sci-Fi,509,13.22
+Moonlit Vows,Liam Johnson,Nonfiction,695,21.1
+Moonlit Witness,Mia Lopez,Children,839,12.18
+Savage Ashes,Nora Knight,Mystery,287,12.04
+Savage Boundaries,Nora Knight,Mystery,329,17.35
+Savage Casefiles,Ruby Page,Sci-Fi,491,18.84
+Savage Crossing,Levi Young,Nonfiction,506,18.8
+Savage Flames,Ruby Chen,Self-Help,1116,15.32
+Savage Haven,Ava Lawson,True Crime,923,16.58
+Savage Hunt,Sage Page,Sci-Fi,1154,17.93
+Savage Letters,Cooper Davis,Fantasy,946,17.05
+Savage Pact,Ivy Chen,Horror,550,12.26
+Savage Ridge,Jack Ramos,Historical,354,15.79
+Savage Ritual,Aria Adams,Cooking,1051,29.86
+Savage Shards,Ruby Newman,Self-Help,1082,15.96
+Savage Skies,Lily Brooks,Self-Help,570,12.94
+Savage Storm,Olivia Johnson,Romance,2006,11.47
+Savage Thaw,Lily Foster,True Crime,2046,12.36
+Savage Tides,Jade Diaz,Historical,737,14.02
+Savage Tracks,Zoe Lopez,Cooking,328,18.76
+Savage Trails,Emma Hayes,Sci-Fi,384,11.94
+Savage Vows,Liam Khan,True Crime,1728,17.37
+Savage Witness,Henry Stone,Historical,1090,17.02
+Savage Woods,Maya Quinn,Children,341,8.44
+Scarlet Ashes,Iris Khan,Children,233,12.3
+Scarlet Boundaries,Lily Foster,Romance,1408,9.79
+Scarlet Casefiles,Olivia Reed,Nonfiction,1470,15.28
+Scarlet Echoes,Aria Nguyen,Children,512,11.65
+Scarlet Flames,Jade Vega,Nonfiction,736,17.29
+Scarlet Haven,Aria Park,Romance,1024,11.78
+Scarlet Hearts,Jade Diaz,Fantasy,941,18.64
+Scarlet Hunt,Sage Quinn,Horror,1140,12.62
+Scarlet Labyrinth,Aria Adams,Romance,1966,14.8
+Scarlet Letters,Aiden Bennett,Romance,1781,13.93
+Scarlet Shards,Jack Johnson,Self-Help,638,17.68
+Scarlet Shelter,Emma Stone,Outdoor Survival,952,24.47
+Scarlet Skies,Cooper Davis,Outdoor Survival,1142,17.79
+Scarlet Storm,Lily Park,Outdoor Survival,810,17.82
+Scarlet Summit,Henry Miller,Nonfiction,656,16.26
+Scarlet Thaw,Leo Stone,Self-Help,604,13.13
+Scarlet Thorns,Aria Reed,Romance,863,9.57
+Scarlet Tides,Nora Williams,Cooking,737,28.19
+Scarlet Tracks,Mia Jenkins,Outdoor Survival,959,22.39
+Scarlet Trails,Evan West,Fantasy,636,19.81
+Scarlet Vows,Iris Garcia,Romance,1436,10.02
+Scarlet Witness,Jade Vega,Romance,1721,13.75
+Scarlet Woods,Emma Lawson,Outdoor Survival,1715,19.6
+Secret Boundaries,Mila Smith,Mystery,409,13.11
+Secret Casefiles,Emma Hayes,Children,386,7.13
+Secret Crossing,Aiden Reed,True Crime,1931,14.31
+Secret Echoes,Jade Diaz,True Crime,1318,14.13
+Secret Flames,Nora Kim,Romance,1076,12.96
+Secret Harbor,Nova Knight,True Crime,1193,17.14
+Secret Haven,Owen Rivera,True Crime,1147,19.83
+Secret Hearts,Mason Brown,True Crime,1940,16.76
+Secret Hunt,Aiden Reed,True Crime,1795,18.26
+Secret Letters,Mia Jenkins,Romance,1093,15.36
+Secret Pact,Ivy Chen,Cooking,227,26.19
+Secret Ridge,Isla Lawson,True Crime,1048,16.88
+Secret Ritual,Isla Foster,Horror,614,14.98
+Secret Shards,Henry Brown,Outdoor Survival,1240,15.45
+Secret Shelter,Kai Vega,Children,764,12.5
+Secret Storm,Zoe Lopez,Outdoor Survival,809,20.49
+Secret Summit,Aria Hayes,Romance,1536,15.13
+Secret Thaw,Chloe Lopez,Romance,940,14.76
+Secret Thorns,Chloe Hudson,Outdoor Survival,1345,16.71
+Secret Tracks,Henry Hudson,Mystery,890,12.9
+Secret Vows,Mia Zhang,Sci-Fi,648,13.1
+Secret Witness,Henry Hudson,Historical,658,16.36
+Secret Woods,Ivy Chen,Outdoor Survival,1622,24.1
+Shadow Ashes,Isla Page,Romance,1355,15.78
+Shadow Boundaries,Evan Rivera,True Crime,1046,14.64
+Shadow Casefiles,Ryan Lopez,Nonfiction,854,19.14
+Shadow Crossing,Chloe Stone,Children,802,8.53
+Shadow Echoes,Sage Newman,Romance,1986,13.45
+Shadow Flames,Emma Hayes,Horror,1213,15.07
+Shadow Harbor,Jade Newman,Self-Help,719,18.27
+Shadow Haven,Lucas Nguyen,Outdoor Survival,1442,16.05
+Shadow Hearts,Sage Newman,Outdoor Survival,1094,18.52
+Shadow Hunt,Iris Johnson,True Crime,919,19.54
+Shadow Labyrinth,Mia Lopez,Romance,1240,10.0
+Shadow Letters,Leo Smith,Horror,971,15.76
+Shadow Pact,Isla Brown,Children,629,9.85
+Shadow Promises,Cooper Miller,Sci-Fi,1001,11.97
+Shadow Ritual,Zoe Rivera,True Crime,1267,13.49
+Shadow Shards,Maya Quinn,Sci-Fi,637,18.09
+Shadow Shelter,Chloe Lopez,Historical,481,11.56
+Shadow Storm,Mia Jenkins,Outdoor Survival,917,21.93
+Shadow Summit,Cooper Rivera,Outdoor Survival,1088,18.52
+Shadow Survivor,Iris Williams,Historical,643,18.5
+Shadow Thaw,Evan Quinn,Nonfiction,324,15.73
+Shadow Thorns,Levi Young,Self-Help,1171,14.82
+Shadow Tracks,Cooper Davis,Fantasy,832,13.58
+Shadow Trails,Leo Stone,Sci-Fi,1031,17.91
+Shadow Vows,Leo Smith,Cooking,818,21.25
+Shifting Boundaries,Mason Young,Nonfiction,1039,24.55
+Shifting Casefiles,Nora Hudson,Outdoor Survival,1026,20.4
+Shifting Crossing,Ezra Williams,Cooking,667,24.26
+Shifting Echoes,Lucas Kim,Outdoor Survival,1074,24.98
+Shifting Flames,Theo Shaw,Horror,1121,13.88
+Shifting Harbor,Isla Ali,Romance,1489,14.21
+Shifting Haven,Emma Hayes,Romance,1288,14.11
+Shifting Labyrinth,Nova Williams,Outdoor Survival,2118,16.96
+Shifting Letters,Theo Kim,Outdoor Survival,1172,24.1
+Shifting Pact,Maya Bennett,Romance,1762,13.12
+Shifting Promises,Mia Jenkins,Outdoor Survival,1404,15.3
+Shifting Ritual,Jack Johnson,Nonfiction,733,13.62
+Shifting Shards,Iris Garcia,Self-Help,738,12.06
+Shifting Skies,Sofia Stone,Nonfiction,942,23.1
+Shifting Storm,Mia Lopez,Nonfiction,536,20.99
+Shifting Survivor,Ezra Young,Sci-Fi,414,11.9
+Shifting Thaw,Maya Quinn,Outdoor Survival,1336,20.29
+Shifting Thorns,Chloe Stone,Fantasy,533,16.27
+Shifting Tracks,Lily Park,Mystery,499,12.44
+Shifting Trails,Iris Ali,Outdoor Survival,1801,18.04
+Shifting Woods,Emma Rivera,Nonfiction,1033,17.2
+Silent Ashes,Ruby Chen,Children,745,7.8
+Silent Boundaries,Isla Bennett,Self-Help,756,13.33
+Silent Casefiles,Aria West,Outdoor Survival,1223,23.36
+Silent Crossing,Jack Johnson,Historical,635,17.68
+Silent Flames,Iris Chen,Children,494,8.68
+Silent Harbor,Ryan Vega,Outdoor Survival,762,17.67
+Silent Haven,Ruby Chen,Outdoor Survival,1928,23.18
+Silent Hearts,Ivy Page,Cooking,1087,29.79
+Silent Hunt,Olivia Johnson,Fantasy,640,11.83
+Silent Labyrinth,Levi Carter,Outdoor Survival,1387,22.62
+Silent Letters,Ruby Hudson,Romance,1117,15.78
+Silent Pact,Liam Miller,Romance,1438,10.11
+Silent Promises,Kai Rivera,Outdoor Survival,713,17.69
+Silent Ritual,Ivy Jenkins,Outdoor Survival,983,22.35
+Silent Shards,Nova Knight,Mystery,1270,13.41
+Silent Shelter,Maya Patel,Outdoor Survival,1285,15.73
+Silent Skies,Levi Young,Romance,1584,14.11
+Silent Summit,Aiden Lopez,Historical,485,13.39
+Silent Survivor,Ava Wells,Mystery,1060,11.56
+Silent Thaw,Nova Williams,Romance,1097,13.84
+Silent Tides,Mia Diaz,Outdoor Survival,1312,17.6
+Silent Tracks,Sofia Stone,Outdoor Survival,1486,15.37
+Silent Trails,Emma Hayes,Historical,643,12.06
+Silent Vows,Aria Park,Children,1051,7.99
+Silent Witness,Jade Newman,Mystery,338,14.07
+Stormy Ashes,Isla Bennett,True Crime,823,16.65
+Stormy Casefiles,Aria Lopez,True Crime,1492,17.96
+Stormy Crossing,Mason Brown,Outdoor Survival,1576,16.8
+Stormy Echoes,Zoe Rivera,Mystery,760,13.75
+Stormy Flames,Ruby Page,Outdoor Survival,2102,19.39
+Stormy Harbor,Mia Jenkins,Self-Help,1325,13.14
+Stormy Haven,Ruby Shaw,Romance,1370,11.31
+Stormy Hunt,Iris Khan,True Crime,1212,13.05
+Stormy Letters,Jade West,Outdoor Survival,1070,24.94
+Stormy Pact,Aria Lopez,Horror,404,12.75
+Stormy Promises,Ada Park,Romance,2461,12.97
+Stormy Ritual,Cooper Rivera,Sci-Fi,418,16.02
+Stormy Shelter,Theo Davis,Outdoor Survival,989,15.26
+Stormy Skies,Ryan Bennett,Nonfiction,712,24.01
+Stormy Storm,Isla Brooks,Children,242,8.19
+Stormy Summit,Aria Park,Outdoor Survival,2270,23.26
+Stormy Survivor,Liam Khan,Horror,745,15.02
+Stormy Thaw,Iris Ali,True Crime,1830,12.59
+Stormy Thorns,Iris Carter,Outdoor Survival,1042,15.68
+Stormy Tides,Cooper Davis,Romance,1355,12.9
+Stormy Tracks,Sage Shaw,Self-Help,948,13.66
+Stormy Trails,Ezra Williams,Sci-Fi,1056,15.77
+Stormy Vows,Theo Ramos,Romance,1973,14.24
+Stormy Witness,Sage Page,Cooking,928,28.31
+Stormy Woods,Jack Page,Romance,1808,12.59
+Wayward Boundaries,Ada Hudson,Romance,863,12.57
+Wayward Casefiles,Mila Stone,Romance,1946,10.95
+Wayward Echoes,Emma Lawson,Self-Help,1022,14.42
+Wayward Flames,Emma Page,Romance,1906,11.87
+Wayward Hearts,Sage Lopez,True Crime,1441,13.52
+Wayward Hunt,Ava Brooks,Fantasy,1109,14.25
+Wayward Letters,Ada Nguyen,Romance,1111,12.55
+Wayward Pact,Owen Nguyen,True Crime,1114,18.31
+Wayward Promises,Kai Rivera,Sci-Fi,1214,11.86
+Wayward Ridge,Maya Patel,Romance,1235,15.23
+Wayward Ritual,Aria West,Nonfiction,952,17.18
+Wayward Shards,Maya Vega,Outdoor Survival,2224,18.63
+Wayward Shelter,Nora Knight,True Crime,1691,18.22
+Wayward Skies,Liam Page,Sci-Fi,761,17.32
+Wayward Summit,Ava Wells,Fantasy,617,11.51
+Wayward Survivor,Jade Carter,Outdoor Survival,1744,24.77
+Wayward Thaw,Nora Patel,Romance,984,14.45
+Wayward Thorns,Nora Hudson,Romance,1432,13.63
+Wayward Tracks,Ivy Chen,Outdoor Survival,1064,16.31
+Wayward Trails,Ryan Foster,Outdoor Survival,1637,18.29
+Wayward Vows,Iris Williams,Romance,1516,15.18
+Wayward Witness,Nora Smith,Horror,240,12.2
+Whispering Ashes,Cooper Davis,Horror,738,9.5
+Whispering Boundaries,Sage Chen,True Crime,1400,14.03
+Whispering Casefiles,Jack Lopez,Historical,568,18.27
+Whispering Crossing,Ryan Patel,Horror,1008,15.24
+Whispering Echoes,Noah Wells,True Crime,950,18.08
+Whispering Flames,Sage Lopez,Mystery,1000,14.17
+Whispering Harbor,Leo Park,Outdoor Survival,1439,16.6
+Whispering Haven,Nora Smith,Children,1174,7.92
+Whispering Hearts,Leo Stone,True Crime,1810,13.71
+Whispering Hunt,Aria Garcia,Horror,707,16.02
+Whispering Letters,Emma Lawson,Historical,706,14.33
+Whispering Pact,Nova Williams,Historical,520,14.37
+Whispering Ritual,Eli Quinn,True Crime,1700,12.1
+Whispering Shards,Sage Quinn,Mystery,286,17.84
+Whispering Shelter,Lucas Nguyen,Horror,1058,10.11
+Whispering Skies,Aria Wells,True Crime,1418,17.65
+Whispering Storm,Leo Stone,Outdoor Survival,1620,18.37
+Whispering Summit,Sage Quinn,Outdoor Survival,1057,19.46
+Whispering Survivor,Iris Smith,Romance,1682,15.6
+Whispering Thorns,Sage Reed,True Crime,2028,17.22
+Whispering Tides,Ivy Reed,Nonfiction,270,17.26
+Whispering Tracks,Aria West,Children,572,9.53
+Whispering Trails,Isla Bennett,Outdoor Survival,1272,23.35
+Whispering Witness,Cooper Brooks,Romance,1548,13.36
+Whispering Woods,Isla Lawson,True Crime,1656,12.93
+Wild Ashes,Ezra Vega,Horror,973,10.31
+Wild Boundaries,Lucas Kim,Sci-Fi,704,11.77
+Wild Casefiles,Evan Chen,Outdoor Survival,1612,23.69
+Wild Crossing,Isla Zhang,Mystery,617,10.36
+Wild Flames,Ruby Hudson,Outdoor Survival,1513,21.96
+Wild Harbor,Jack Knight,Fantasy,757,15.97
+Wild Haven,Ethan Zhang,True Crime,709,15.03
+Wild Hearts,Owen Rivera,Children,305,11.86
+Wild Hunt,Ryan Foster,Romance,1244,14.7
+Wild Labyrinth,Isla Garcia,Cooking,1038,19.11
+Wild Letters,Mia Diaz,Sci-Fi,608,11.44
+Wild Pact,Mila Smith,Nonfiction,1141,21.69
+Wild Promises,Ryan Patel,Self-Help,698,12.4
+Wild Ridge,Sage Quinn,Cooking,1039,28.21
+Wild Ritual,Iris Johnson,Historical,863,17.83
+Wild Shards,Ruby Newman,Horror,337,11.02
+Wild Skies,Henry Brown,Historical,358,13.87
+Wild Storm,Cooper Miller,Mystery,1122,12.93
+Wild Summit,Iris Williams,Romance,1604,10.98
+Wild Thaw,Nova Knight,Romance,1550,10.12
+Wild Thorns,Sage Quinn,Sci-Fi,860,17.62
+Wild Tides,Henry Stone,Romance,1687,12.06
+Wild Tracks,Maya Vega,True Crime,1134,17.09
+Wild Trails,Iris Chen,Historical,323,17.75
+Wild Vows,Emma Stone,Nonfiction,1022,19.63
+Wild Witness,Ariana Stone,Horror,332,13.81
+Winter Ashes,Zoe Hayes,Cooking,1109,24.35
+Winter Boundaries,Jade Smith,Romance,1372,13.0
+Winter Flames,Maya Williams,Romance,988,9.69
+Winter Haven,Jade Hudson,Historical,539,19.28
+Winter Hearts,Sofia Carter,Outdoor Survival,1129,22.52
+Winter Hunt,Levi Young,Romance,1670,15.64
+Winter Labyrinth,Levi Young,True Crime,1474,14.13
+Winter Letters,Sage Newman,Cooking,958,29.63
+Winter Promises,Aria Garcia,Romance,1336,13.78
+Winter Ridge,Chloe Lopez,Historical,1055,18.61
+Winter Shards,Ava Wells,Mystery,865,13.92
+Winter Shelter,Isla Bennett,Romance,1862,11.74
+Winter Skies,Henry Miller,Outdoor Survival,2038,19.01
+Winter Summit,Liam Johnson,True Crime,1598,12.51
+Winter Thaw,Mia Zhang,Romance,1580,10.57
+Winter Thorns,Ryan Bennett,Outdoor Survival,1432,17.45
+Winter Tides,Ivy Jenkins,Romance,1555,15.06
+Winter Tracks,Evan Rivera,Historical,410,12.63
+Winter Trails,Chloe Stone,True Crime,1004,19.43
+Winter Vows,Maya Patel,Cooking,876,21.73
+Winter Witness,Liam West,True Crime,1580,12.27

@@ -1,0 +1,115 @@
+<!--
+Dashboard template for Bookstore/Library app.
+Purpose: show quick links to Inventory and Sales, with a role-based greeting.
+Minimal CSS-in-page for a simple, centered layout and background image.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Bookstore Management System</title>
+    <style>
+        /* Full-page centered layout with a dimmed background image */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                       url('{{ url_for("static", filename="images/dashboard.webp") }}') no-repeat center center;
+            background-size: cover;
+            color: white;
+            position: relative;
+        }
+        /* Card container that holds the dashboard links */
+        .dashboard-container {
+            position: relative;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.5);
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            width: 100%;
+            max-width: 400px;
+            margin: 10px;
+        }
+        /* Simple header for the welcome text */
+        .dashboard-header {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        /* Style the links as full-width buttons inside the card */
+        .dashboard-container a {
+            display: block;
+            width: calc(100% - 20px);
+            padding: 15px;
+            margin: 10px auto;
+            text-decoration: none;
+            color: white;
+            background-color: #333;
+            text-align: center;
+            font-size: 18px;
+            cursor: pointer;
+            border: none;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        .dashboard-container a:hover {
+            background-color: #555;
+            transform: scale(1.05);
+        }
+        /* Separate, smaller box for the logout link */
+        .logout-container {
+            position: relative;
+            text-align: center;
+            background-color: #333;
+            padding: 10px 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            width: auto;
+            margin: 10px auto;
+        }
+        .logout-container a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            cursor: pointer;
+            transition: color 0.3s, transform 0.3s;
+        }
+        .logout-container a:hover {
+            color: #ddd;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Target for role-based greeting -->
+        <div class="dashboard-header" id="welcome-message">Welcome</div>
+
+        <!-- Primary navigation links -->
+        <a id="manage-inventory-link" href="{{ url_for('inventory.manage_inventory_page') }}">Manage Inventory</a>
+        <a id="track-sales-link" href="{{ url_for('sales.sales_page') }}">Track Sales</a>
+    </div>
+
+    <!-- Link to server-side logout route -->
+    <div class="logout-container">
+        <a href="{{ url_for('auth.logout') }}">Logout</a>
+    </div>
+
+    <script>
+    // After the DOM is ready, adjust the greeting based on the injected role
+    document.addEventListener("DOMContentLoaded", function() {
+        const role = "{{ role }}";  // set by Flask/Jinja when rendering
+        // Show a slightly different greeting for employees
+        if (role === 'employee') {
+            document.getElementById('welcome-message').textContent = 'Welcome, Employee';
+        } else {
+            document.getElementById('welcome-message').textContent = 'Welcome';
+        }
+    });
+    </script>
+</body>
+</html>

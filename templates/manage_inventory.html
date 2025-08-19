@@ -1,0 +1,280 @@
+<!--
+Manage Inventory template.
+Purpose: admin CRUD UI for books with a simple form + table.
+Data flow: JS fetches from Flask JSON routes and updates the DOM.
+(Comments only; no functional changes.)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Manage Inventory - Bookstore Management System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    /* Full-page centered layout with dimmed background image */
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background:
+        linear-gradient(to bottom, rgba(0,0,0,.5), rgba(0,0,0,.5)),
+        url('{{ url_for("static", filename="images/manage_inventory.webp") }}') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+    /* Main content card */
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      background: rgba(255,255,255,.5);
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,.2);
+      color: #333;
+      margin: 20px;
+    }
+    h1 { margin: 0 0 12px; font-size: 24px; }
+    /* Header bar with title + back link */
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;
+    }
+    .topbar a { color: #fff; text-decoration: none; background: #333; padding: 8px 10px; }
+    /* Two-column layout: form (left) and table (right) */
+    .grid {
+      display: grid; grid-template-columns: 1fr 2fr; gap: 24px;
+    }
+    /* Book form */
+    form { display: grid; gap: 10px; align-content: start; }
+    label { display: grid; gap: 6px; font-weight: 600; }
+    input[type="text"], input[type="number"] {
+      padding: 10px; border: 1px solid #ccc; outline: none;
+    }
+    /* Buttons */
+    button {
+      padding: 10px 12px; background: #333; color: #fff; border: none; cursor: pointer;
+      transition: background-color .3s, transform .3s;
+    }
+    button:hover { background: #555; transform: scale(1.02); }
+    /* Books table */
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ddd; padding: 8px; background: rgba(255,255,255,.75); }
+    th { background: rgba(246,246,246,.9); text-align: left; }
+    .actions {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    }
+    .actions button { margin: 0; }
+    .muted { color: #222; }
+
+    /* Subtle, distinct colors per action */
+    .btn-edit   { background: #2d6cdf; }   /* blue */
+    .btn-edit:hover   { background: #2557b5; }
+
+    .btn-sell   { background: #2e7d32; }   /* green */
+    .btn-sell:hover   { background: #255d27; }
+
+    .btn-delete { background: #c62828; }   /* red */
+    .btn-delete:hover { background: #a32222; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <h1>Manage Inventory</h1>
+      <a class="btn" href="{{ url_for('dashboard.dashboard') }}">Back to Dashboard</a>
+    </div>
+
+    <div class="grid">
+      <!-- CRUD form (create/update) -->
+      <form id="book-form" autocomplete="off">
+        <input type="hidden" id="book-id" />
+        <label>
+          Title
+          <input type="text" id="title" required />
+        </label>
+        <label>
+          Author
+          <input type="text" id="author" required />
+        </label>
+        <label>
+          Quantity
+          <input type="number" id="quantity" required min="0" step="1" />
+        </label>
+        <label>
+          Price
+          <input type="number" id="price" required min="0" step="0.01" />
+        </label>
+        <label>
+          Genre
+          <input type="text" id="genre" required />
+        </label>
+        <div>
+          <button type="submit" id="save-btn">Add Book</button>
+          <button type="button" id="reset-btn">Reset</button>
+        </div>
+      </form>
+
+      <!-- Book list / actions -->
+      <div>
+        <table id="books-table">
+          <thead>
+            <tr>
+              <th style="width:60px;">ID</th>
+              <th>Title</th>
+              <th>Author</th>
+              <th>Genre</th>
+              <th style="width:100px;">Qty</th>
+              <th style="width:120px;">Price</th>
+              <th style="width:160px;">Actions</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+<script>
+/* ------- Element refs ------- */
+const tableBody = document.querySelector("#books-table tbody");
+const form = document.getElementById("book-form");
+const idEl = document.getElementById("book-id");
+const titleEl = document.getElementById("title");
+const authorEl = document.getElementById("author");
+const qtyEl = document.getElementById("quantity");
+const priceEl = document.getElementById("price");
+const saveBtn = document.getElementById("save-btn");
+const resetBtn = document.getElementById("reset-btn");
+const genreEl = document.getElementById("genre");
+
+/* Load current books and render table rows */
+function loadBooks() {
+  fetch("/get_books")
+    .then(r => r.json())
+    .then(data => {
+      tableBody.innerHTML = "";
+      (data.books || []).forEach(b => {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td>${b.id}</td>
+          <td>${b.title}</td>
+          <td>${b.author}</td>
+          <td>${b.genre}</td>
+          <td>${b.quantity}</td>
+          <td>$${Number(b.price).toFixed(2)}</td>
+          <td class="actions">
+            <button class="btn-edit" data-id="${b.id}" data-action="edit">Edit</button>
+            <button class="btn-sell" data-id="${b.id}" data-action="sell">Sell</button>
+            <button class="btn-delete" data-id="${b.id}" data-action="delete">Delete</button>
+          </td>
+        `;
+        tableBody.appendChild(tr);
+      });
+    })
+    .catch(err => alert("Failed to load books"));
+}
+
+/* Clear form and restore default button text */
+function resetForm() {
+  idEl.value = "";
+  titleEl.value = "";
+  authorEl.value = "";
+  qtyEl.value = "";
+  priceEl.value = "";
+  genreEl.value = "";
+  saveBtn.textContent = "Add Book";
+}
+
+/* Handle create/update submit */
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const payload = {
+    title: titleEl.value.trim(),
+    author: authorEl.value.trim(),
+    genre: genreEl.value.trim(),
+    quantity: qtyEl.value,
+    price: priceEl.value
+  };
+
+  const isUpdate = Boolean(idEl.value);
+  const url = isUpdate ? "/update_book" : "/add_book";
+  if (isUpdate) payload.id = idEl.value;
+
+  fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload)
+  })
+  .then(r => {
+    if (!r.ok) return r.json().then(x => Promise.reject(x));
+    return r.json();
+  })
+  .then(() => { resetForm(); loadBooks(); })  // refresh UI on success
+  .catch(err => alert(err.error || "Request failed"));
+});
+
+/* Delegate action buttons (edit/sell/delete) */
+tableBody.addEventListener("click", (e) => {
+  const btn = e.target.closest("button");
+  if (!btn) return;
+  const id = btn.getAttribute("data-id");
+  const action = btn.getAttribute("data-action");
+
+  // Fill form for editing selected row
+  if (action === "edit") {
+    const tr = btn.closest("tr");
+    idEl.value = id;
+    titleEl.value = tr.children[1].textContent;
+    authorEl.value = tr.children[2].textContent;
+    genreEl.value = tr.children[3].textContent; 
+    qtyEl.value = tr.children[4].textContent;
+    priceEl.value = tr.children[5].textContent.replace("$", "");
+    saveBtn.textContent = "Update Book";
+  }
+
+  // Record a sale; backend will decrease stock
+  if (action === "sell") {
+    const qtyStr = prompt("Quantity to sell?");
+    if (qtyStr === null) return; // cancelled
+    const quantity = parseInt(qtyStr, 10);
+    if (!Number.isInteger(quantity) || quantity <= 0) {
+      alert("Enter a positive whole number.");
+      return;
+    }
+    fetch("/record_sale", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ book_id: id, quantity })
+    })
+    .then(r => { if (!r.ok) return r.json().then(x => Promise.reject(x)); return r.json(); })
+    .then(() => loadBooks()) // refresh stock display
+    .catch(err => alert(err.error || "Request failed"));
+  }
+
+  // Delete a book after confirmation
+  if (action === "delete") {
+    if (!confirm("Delete this book?")) return;
+    fetch("/delete_book", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id })
+    })
+    .then(r => {
+      if (!r.ok) return r.json().then(x => Promise.reject(x));
+      return r.json();
+    })
+    .then(() => loadBooks())
+    .catch(err => alert(err.error || "Request failed"));
+  }
+});
+
+/* Reset form and initial table load */
+resetBtn.addEventListener("click", resetForm);
+window.addEventListener("DOMContentLoaded", loadBooks);
+</script>
+</body>
+</html>

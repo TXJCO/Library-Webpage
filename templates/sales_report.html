@@ -1,0 +1,204 @@
+<!--
+Sales Reports template.
+Purpose: show daily revenue/units and revenue by genre using Chart.js.
+Flow: user selects dates -> JS POSTs to Flask JSON endpoints -> charts render.
+(Comments only; no functional changes.)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Sales Reports - Bookstore Management System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    /* Centered layout with dimmed background image */
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background:
+        linear-gradient(to bottom, rgba(0,0,0,.5), rgba(0,0,0,.5)),
+        url('{{ url_for("static", filename="images/sales.jpg") }}') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+    /* Main content card */
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      background: rgba(255,255,255,.5);
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,.2);
+      color: #333;
+      margin: 20px;
+    }
+    /* Header bar with title + back link */
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;
+    }
+    .topbar a { color: #fff; text-decoration: none; background: #333; padding: 8px 10px; }
+    h1 { margin: 0 0 12px; font-size: 24px; }
+    /* Date filters and run button */
+    .filters {
+      display: grid; grid-template-columns: 1fr 1fr auto; gap: 12px; align-items: end; margin-bottom: 16px;
+    }
+    label { display: grid; gap: 6px; font-weight: 600; }
+    input[type="date"] { padding: 8px; border: 1px solid #ccc; }
+    /* Button styling (matches app) */
+    button {
+      padding: 10px 12px; background: #333; color: #fff; border: none; cursor: pointer;
+      transition: background-color .3s, transform .3s;
+    }
+    button:hover { background: #555; transform: scale(1.02); }
+    /* Chart containers */
+    .chart {
+      width: 100%;
+      height: 360px;
+      background: rgba(255,255,255,.75);
+      border: 1px solid #ddd;
+      margin-bottom: 16px;
+      padding: 8px;
+    }
+    /***** unified button style *****/
+    .btn {
+      background: #333;
+      color: #fff;
+      padding: 10px 12px;
+      text-decoration: none;
+      display: inline-block;
+      transition: background-color .3s, transform .3s;
+    }
+    .btn:hover {
+      background: #555;
+      transform: scale(1.05);
+    }
+  </style>
+  <!-- Chart.js (MIT license) via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <h1>Sales Reports</h1>
+      <a class="btn" href="{{ url_for('dashboard.dashboard') }}">Back to Dashboard</a>
+    </div>
+
+    <!-- Date range inputs; empty = no filter -->
+    <div class="filters">
+      <label>
+        Start Date
+        <input type="date" id="start">
+      </label>
+      <label>
+        End Date
+        <input type="date" id="end">
+      </label>
+      <button id="run">Generate Report</button>
+    </div>
+
+    <!-- Three charts: revenue over time, units over time, revenue by genre -->
+    <div class="chart">
+      <canvas id="revChart"></canvas>
+    </div>
+    <div class="chart">
+      <canvas id="unitChart"></canvas>
+    </div>
+    <div class="chart">
+      <canvas id="genreChart"></canvas>
+    </div>
+
+  </div>
+
+<script>
+/* ------- Elements ------- */
+const startEl = document.getElementById("start");
+const endEl   = document.getElementById("end");
+const runBtn  = document.getElementById("run");
+
+let revChart, unitChart, genreChart;
+
+/* Build a simple line chart */
+function buildChart(ctx, label, labels, data) {
+  return new Chart(ctx, {
+    type: "line",
+    data: { labels, datasets: [{ label, data }] },
+    options: { responsive: true, maintainAspectRatio: false, scales: { y: { beginAtZero: true } } }
+  });
+}
+
+/* Build a simple bar chart */
+function buildBarChart(ctx, label, labels, data) {
+  return new Chart(ctx, {
+    type: "bar",
+    data: { labels, datasets: [{ label, data }] },
+    options: { responsive: true, maintainAspectRatio: false, scales: { y: { beginAtZero: true } } }
+  });
+}
+
+/* Render revenue + units charts with a basic "No Data" fallback */
+function renderCharts(rows) {
+  const list    = Array.isArray(rows) ? rows : [];
+  const labels  = list.length ? list.map(r => r.date)    : ["No Data"];
+  const revenue = list.length ? list.map(r => r.revenue) : [0];
+  const units   = list.length ? list.map(r => r.units)   : [0];
+
+  if (revChart)  revChart.destroy();   // clear previous chart instances
+  if (unitChart) unitChart.destroy();
+
+  revChart  = buildChart(document.getElementById("revChart"),  "Revenue", labels, revenue);
+  unitChart = buildChart(document.getElementById("unitChart"), "Units",   labels, units);
+}
+
+/* Render genre breakdown bar chart with a "No Data" fallback */
+function renderGenreChart(genres) {
+  const clean   = Array.isArray(genres) ? genres : [];
+  if (genreChart) genreChart.destroy();
+
+  const labels  = clean.length ? clean.map(g => g.genre)                : ["No Data"];
+  const revenue = clean.length ? clean.map(g => Number(g.revenue) || 0) : [0];
+
+  genreChart = buildBarChart(
+    document.getElementById("genreChart"),
+    "Revenue by Genre",
+    labels,
+    revenue
+  );
+}
+
+/* Gather dates, call Flask JSON endpoints, and render charts */
+function runReport() {
+  const payload = {};
+  if (startEl.value) payload.start_date = startEl.value;
+  if (endEl.value)   payload.end_date   = endEl.value;
+
+  // Daily totals (revenue + units)
+  fetch("/generate_sales_report", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload)
+  })
+  .then(r => { if (!r.ok) return r.json().then(x => Promise.reject(x)); return r.json(); })
+  .then(data => renderCharts(data.daily_totals || []))
+  .catch(err => alert(err.error || "Report failed"));
+
+  // Genre revenue breakdown
+  fetch("/generate_genre_report", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload)
+  })
+  .then(r => { if (!r.ok) return r.json().then(x => Promise.reject(x)); return r.json(); })
+  .then(data => renderGenreChart(data.genres || []))
+  .catch(err => console.warn(err.error || "Genre report failed"));
+}
+
+/* Bind events and render initial charts */
+runBtn.addEventListener("click", runReport);
+window.addEventListener("DOMContentLoaded", runReport);
+</script>
+</body>
+</html>
